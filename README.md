@@ -1,5 +1,8 @@
-﻿<p align="center">
-  <img src="assets/ufersa.png" alt="Brasão da UFERSA" width="130">
+<p align="center">
+  
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9f69084a-7911-4216-b9b8-21228f56281a" alt="Brasão da UFERSA" width="130">
 </p>
 
 <h3 align="center">UNIVERSIDADE FEDERAL RURAL DO SEMI-ÁRIDO (UFERSA)</h3>
@@ -49,4 +52,3 @@ Este repositório reúne o projeto da terceira unidade da disciplina, que classi
 
 - Almeida, T. & Hidalgo, J. (2011). *SMS Spam Collection* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CC84
 - Pedregosa et al. *Scikit-learn: Machine Learning in Python*. Journal of Machine Learning Research, 12, 2011.
-
