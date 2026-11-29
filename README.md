@@ -13,7 +13,7 @@
 
 ---
 
-<h1 align="center">Detecção de spam em mensagens: classificação com regressão logística</h1>
+<h1 align="center">Aprendizado de Máquina para uso de detecção de Spam</h1>
 
 <p align="center">
   <b>Disciplina:</b> PAM0466 – Sistemas Inteligentes<br>
