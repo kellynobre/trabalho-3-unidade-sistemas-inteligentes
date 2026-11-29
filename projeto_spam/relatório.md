@@ -1,4 +1,4 @@
-# Detecção de spam em mensagens: classificação com regressão logística
+# Aprendizado de Máquina para uso de detecção de Spam
 
 **Disciplina:** PAM0466 – Sistemas Inteligentes · **UFERSA – Campus Pau dos Ferros**
 **Equipe:** Ana Kelly Nobre Costa, Pedro Artur Pessoa Alves e Tales Igor Almeida Silva
