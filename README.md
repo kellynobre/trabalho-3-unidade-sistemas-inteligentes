@@ -23,7 +23,7 @@
 
 ---
 
-## Equipe
+## Grupo
 
 | Nome |
 | --- |
