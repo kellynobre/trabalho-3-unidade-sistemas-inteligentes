@@ -43,7 +43,7 @@ Este repositório reúne o projeto da terceira unidade da disciplina, que classi
 
 ## Como executar
 
-1. Baixe o repositório (botão verde **Code → Download ZIP**) e extraia.
+1. Baixe o repositório e extraia.
 2. Instale as bibliotecas: `pip install -r projeto_spam/requirements.txt`
 3. Abra o Jupyter: `jupyter notebook`
 4. Abra `projeto_spam/projeto_spam.ipynb` e use **Kernel → Restart & Run All**.
